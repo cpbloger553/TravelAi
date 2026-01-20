@@ -1,0 +1,287 @@
+{
+  "Delhi": [
+    { "name": "Taj Mahal Day Trip", "image": "images/delhi-taj-mahal-day-trip.jpg" },
+    { "name": "Red Fort & Old Delhi Tour", "image": "delhi-red-fort--old-delhi-tour.jpg" },
+    { "name": "Delhi City Sightseeing", "image": "delhi-delhi-city-sightseeing.jpg" }
+  ],
+  "Mumbai": [
+    { "name": "Gateway of India & Elephanta Caves", "image": "mumbai-gateway-of-india--elephanta-caves.jpg" },
+    { "name": "Marine Drive & Chowpatty", "image": "mumbai-marine-drive--chowpatty.jpg" },
+    { "name": "Bollywood Tour", "image": "mumbai-bollywood-tour.jpg" }
+  ],
+  "Chennai": [
+    { "name": "Marina Beach & Temples", "image": "chennai-marina-beach--temples.jpg" },
+    { "name": "Fort St. George Tour", "image": "chennai-fort-st-george-tour.jpg" },
+    { "name": "South India Cuisine Experience", "image": "chennai-south-india-cuisine-experience.jpg" }
+  ],
+  "Kolkata": [
+    { "name": "Victoria Memorial & Howrah Bridge", "image": "kolkata-victoria-memorial--howrah-bridge.jpg" },
+    { "name": "Sunderbans Day Trip", "image": "kolkata-sunderbans-day-trip.jpg" },
+    { "name": "Bengali Culture Tour", "image": "kolkata-bengali-culture-tour.jpg" }
+  ],
+  "Bangalore": [
+    { "name": "Cubbon Park & Lalbagh", "image": "bangalore-cubbon-park--lalbagh.jpg" },
+    { "name": "Tech Parks & Gardens", "image": "bangalore-tech-parks--gardens.jpg" },
+    { "name": "Mysore Day Trip", "image": "bangalore-mysore-day-trip.jpg" }
+  ],
+  "Goa": [
+    { "name": "Beach Hopping Tour", "image": "goa-beach-hopping-tour.jpg" },
+    { "name": "Old Goa Churches", "image": "goa-old-goa-churches.jpg" },
+    { "name": "Water Sports Adventure", "image": "goa-water-sports-adventure.jpg" }
+  ],
+  "Jaipur": [
+    { "name": "Amber Fort & City Palace", "image": "jaipur-amber-fort--city-palace.jpg" },
+    { "name": "Hawa Mahal & Jantar Mantar", "image": "jaipur-hawa-mahal--jantar-mantar.jpg" },
+    { "name": "Desert Safari", "image": "jaipur-desert-safari.jpg" }
+  ],
+  "Agra": [
+    { "name": "Taj Mahal Sunrise", "image": "agra-taj-mahal-sunrise.jpg" },
+    { "name": "Agra Fort & Fatehpur Sikri", "image": "agra-agra-fort--fatehpur-sikri.jpg" },
+    { "name": "Taj Mahal Photography Tour", "image": "agra-taj-mahal-photography-tour.jpg" }
+  ],
+  "Kochi": [
+    { "name": "Chinese Fishing Nets", "image": "kochi-chinese-fishing-nets.jpg" },
+    { "name": "Dutch Cemetery & Fort", "image": "kochi-dutch-cemetery--fort.jpg" },
+    { "name": "Backwater Cruise", "image": "kochi-backwater-cruise.jpg" }
+  ],
+  "Shimla": [
+    { "name": "Mall Road & Ridge", "image": "shimla-mall-road--ridge.jpg" },
+    { "name": "Kufri Day Trip", "image": "shimla-kufri-day-trip.jpg" },
+    { "name": "Shimla Hills Trek", "image": "shimla-shimla-hills-trek.jpg" }
+  ],
+  "Hyderabad": [
+    { "name": "Charminar & Old City Tour", "image": "hyderabad-charminar--old-city-tour.jpg" },
+    { "name": "Golconda Fort", "image": "hyderabad-golconda-fort.jpg" },
+    { "name": "Hussain Sagar Lake", "image": "hyderabad-hussain-sagar-lake.jpg" }
+  ],
+  "Pune": [
+    { "name": "Aga Khan Palace", "image": "pune-aga-khan-palace.jpg" },
+    { "name": "Shaniwar Wada", "image": "pune-shaniwar-wada.jpg" },
+    { "name": "Lonavala Day Trip", "image": "pune-lonavala-day-trip.jpg" }
+  ],
+  "Ahmedabad": [
+    { "name": "Sabarmati Ashram", "image": "ahmedabad-sabarmati-ashram.jpg" },
+    { "name": "Akshardham Temple", "image": "ahmedabad-akshardham-temple.jpg" },
+    { "name": "Kankaria Lake", "image": "ahmedabad-kankaria-lake.jpg" }
+  ],
+  "Lucknow": [
+    { "name": "Bara Imambara", "image": "lucknow-bara-imambara.jpg" },
+    { "name": "Lucknow Residency", "image": "lucknow-lucknow-residency.jpg" },
+    { "name": "Rumi Darwaza", "image": "lucknow-rumi-darwaza.jpg" }
+  ],
+  "Kanpur": [
+    { "name": "Kanpur Memorial Church", "image": "kanpur-kanpur-memorial-church.jpg" },
+    { "name": "Phool Bagh", "image": "kanpur-phool-bagh.jpg" },
+    { "name": "Allen Forest Zoo", "image": "kanpur-allen-forest-zoo.jpg" }
+  ],
+  "Nagpur": [
+    { "name": "Deekshabhoomi", "image": "nagpur-deekshabhoomi.jpg" },
+    { "name": "Ramtek Fort", "image": "nagpur-ramtek-fort.jpg" },
+    { "name": "Seminary Hills", "image": "nagpur-seminary-hills.jpg" }
+  ],
+  "Indore": [
+    { "name": "Rajwada Palace", "image": "indore-rajwada-palace.jpg" },
+    { "name": "Lal Bagh Palace", "image": "indore-lal-bagh-palace.jpg" },
+    { "name": "Patalpani Waterfall", "image": "indore-patalpani-waterfall.jpg" }
+  ],
+  "Bhopal": [
+    { "name": "Upper Lake", "image": "bhopal-upper-lake.jpg" },
+    { "name": "Bhimbetka Caves", "image": "bhopal-bhimbetka-caves.jpg" },
+    { "name": "Taj-ul-Masajid", "image": "bhopal-taj-ul-masajid.jpg" }
+  ],
+  "Patna": [
+    { "name": "Patna Museum", "image": "patna-patna-museum.jpg" },
+    { "name": "Golghar", "image": "patna-golghar.jpg" },
+    { "name": "Mahavir Mandir", "image": "patna-mahavir-mandir.jpg" }
+  ],
+  "Ranchi": [
+    { "name": "Hundru Falls", "image": "ranchi-hundru-falls.jpg" },
+    { "name": "Jonha Falls", "image": "ranchi-jonha-falls.jpg" },
+    { "name": "Rock Garden", "image": "ranchi-rock-garden.jpg" }
+  ],
+  "Bhubaneswar": [
+    { "name": "Lingaraj Temple", "image": "bhubaneswar-lingaraj-temple.jpg" },
+    { "name": "Konark Sun Temple", "image": "bhubaneswar-konark-sun-temple.jpg" },
+    { "name": "Nandankanan Zoo", "image": "bhubaneswar-nandankanan-zoo.jpg" }
+  ],
+  "Visakhapatnam": [
+    { "name": "RK Beach", "image": "visakhapatnam-rk-beach.jpg" },
+    { "name": "Araku Valley", "image": "visakhapatnam-araku-valley.jpg" },
+    { "name": "Kailasagiri", "image": "visakhapatnam-kailasagiri.jpg" }
+  ],
+  "Vijayawada": [
+    { "name": "Kanakadurga Temple", "image": "vijayawada-kanakadurga-temple.jpg" },
+    { "name": "Prakasam Barrage", "image": "vijayawada-prakasam-barrage.jpg" },
+    { "name": "Undavalli Caves", "image": "vijayawada-undavalli-caves.jpg" }
+  ],
+  "Coimbatore": [
+    { "name": "Marudamalai Temple", "image": "coimbatore-marudamalai-temple.jpg" },
+    { "name": "Vellingiri Hills", "image": "coimbatore-vellingiri-hills.jpg" },
+    { "name": "Anamalai Tiger Reserve", "image": "coimbatore-anamalai-tiger-reserve.jpg" }
+  ],
+  "Madurai": [
+    { "name": "Meenakshi Temple", "image": "madurai-meenakshi-temple.jpg" },
+    { "name": "Thirumalai Nayakkar Palace", "image": "madurai-thirumalai-nayakkar-palace.jpg" },
+    { "name": "Pazhamudhir Solai", "image": "madurai-pazhamudhir-solai.jpg" }
+  ],
+  "Trichy": [
+    { "name": "Rock Fort Temple", "image": "trichy-rock-fort-temple.jpg" },
+    { "name": "Sri Ranganathaswamy Temple", "image": "trichy-sri-ranganathaswamy-temple.jpg" },
+    { "name": "Vellore Fort", "image": "trichy-vellore-fort.jpg" }
+  ],
+  "Mysore": [
+    { "name": "Mysore Palace", "image": "mysore-mysore-palace.jpg" },
+    { "name": "Chamundi Hill", "image": "mysore-chamundi-hill.jpg" },
+    { "name": "Brindavan Gardens", "image": "mysore-brindavan-gardens.jpg" }
+  ],
+  "Mangalore": [
+    { "name": "Panambur Beach", "image": "mangalore-panambur-beach.jpg" },
+    { "name": "Kadri Manjunath Temple", "image": "mangalore-kadri-manjunath-temple.jpg" },
+    { "name": "St. Aloysius Chapel", "image": "mangalore-st-aloysius-chapel.jpg" }
+  ],
+  "Thiruvananthapuram": [
+    { "name": "Padmanabhaswamy Temple", "image": "thiruvananthapuram-padmanabhaswamy-temple.jpg" },
+    { "name": "Napier Museum", "image": "thiruvananthapuram-napier-museum.jpg" },
+    { "name": "Kovalam Beach", "image": "thiruvananthapuram-kovalam-beach.jpg" }
+  ],
+  "Kozhikode": [
+    { "name": "Dutch Cemetery", "image": "kozhikode-dutch-cemetery.jpg" },
+    { "name": "Mananchira Square", "image": "kozhikode-mananchira-square.jpg" },
+    { "name": "Kozhikode Beach", "image": "kozhikode-kozhikode-beach.jpg" }
+  ],
+  "Amritsar": [
+    { "name": "Golden Temple", "image": "amritsar-golden-temple.jpg" },
+    { "name": "Jallianwala Bagh", "image": "amritsar-jallianwala-bagh.jpg" },
+    { "name": "Wagah Border", "image": "amritsar-wagah-border.jpg" }
+  ],
+  "Chandigarh": [
+    { "name": "Rock Garden", "image": "chandigarh-rock-garden.jpg" },
+    { "name": "Sukhna Lake", "image": "chandigarh-sukhna-lake.jpg" },
+    { "name": "Capitol Complex", "image": "chandigarh-capitol-complex.jpg" }
+  ],
+  "Ludhiana": [
+    { "name": "Lodhi Fort", "image": "ludhiana-lodhi-fort.jpg" },
+    { "name": "Gurudwara Charan Kamal", "image": "ludhiana-gurudwara-charan-kamal.jpg" },
+    { "name": "Punjab Agricultural University", "image": "ludhiana-punjab-agricultural-university.jpg" }
+  ],
+  "Jammu": [
+    { "name": "Bahu Fort", "image": "jammu-bahu-fort.jpg" },
+    { "name": "Raghunath Temple", "image": "jammu-raghunath-temple.jpg" },
+    { "name": "Mubarak Mandi Palace", "image": "jammu-mubarak-mandi-palace.jpg" }
+  ],
+  "Srinagar": [
+    { "name": "Dal Lake", "image": "srinagar-dal-lake.jpg" },
+    { "name": "Mughal Gardens", "image": "srinagar-mughal-gardens.jpg" },
+    { "name": "Shankaracharya Temple", "image": "srinagar-shankaracharya-temple.jpg" }
+  ],
+  "Dehradun": [
+    { "name": "Robber's Cave", "image": "dehradun-robbers-cave.jpg" },
+    { "name": "Mindrolling Monastery", "image": "dehradun-mindrolling-monastery.jpg" },
+    { "name": "Tapkeshwar Temple", "image": "dehradun-tapkeshwar-temple.jpg" }
+  ],
+  "Haridwar": [
+    { "name": "Har Ki Pauri", "image": "haridwar-har-ki-pauri.jpg" },
+    { "name": "Chandi Devi Temple", "image": "haridwar-chandi-devi-temple.jpg" },
+    { "name": "Mansa Devi Temple", "image": "haridwar-mansa-devi-temple.jpg" }
+  ],
+  "Rishikesh": [
+    { "name": "Beatles Ashram", "image": "rishikesh-beatles-ashram.jpg" },
+    { "name": "Rafting on Ganges", "image": "rishikesh-rafting-on-ganges.jpg" },
+    { "name": "Neer Garh Waterfall", "image": "rishikesh-neer-garh-waterfall.jpg" }
+  ],
+  "Nainital": [
+    { "name": "Naini Lake", "image": "nainital-naini-lake.jpg" },
+    { "name": "Snow View Point", "image": "nainital-snow-view-point.jpg" },
+    { "name": "Nainital Zoo", "image": "nainital-nainital-zoo.jpg" }
+  ],
+  "Darjeeling": [
+    { "name": "Tiger Hill", "image": "darjeeling-tiger-hill.jpg" },
+    { "name": "Batasia Loop", "image": "darjeeling-batasia-loop.jpg" },
+    { "name": "Peace Pagoda", "image": "darjeeling-peace-pagoda.jpg" }
+  ],
+  "Gangtok": [
+    { "name": "Rumtek Monastery", "image": "gangtok-rumtek-monastery.jpg" },
+    { "name": "Nathu La Pass", "image": "gangtok-nathu-la-pass.jpg" },
+    { "name": "Tsomgo Lake", "image": "gangtok-tsomgo-lake.jpg" }
+  ],
+  "Shillong": [
+    { "name": "Umiam Lake", "image": "shillong-umiam-lake.jpg" },
+    { "name": "Shillong Peak", "image": "shillong-shillong-peak.jpg" },
+    { "name": "Don Bosco Museum", "image": "shillong-don-bosco-museum.jpg" }
+  ],
+  "Guwahati": [
+    { "name": "Kamakhya Temple", "image": "guwahati-kamakhya-temple.jpg" },
+    { "name": "Umananda Temple", "image": "guwahati-umananda-temple.jpg" },
+    { "name": "Assam State Museum", "image": "guwahati-assam-state-museum.jpg" }
+  ],
+  "Imphal": [
+    { "name": "Kangla Fort", "image": "imphal-kangla-fort.jpg" },
+    { "name": "Loktak Lake", "image": "imphal-loktak-lake.jpg" },
+    { "name": "INA Memorial", "image": "imphal-ina-memorial.jpg" }
+  ],
+  "Aizawl": [
+    { "name": "Solomon's Temple", "image": "aizawl-solomons-temple.jpg" },
+    { "name": "Durtlang Hills", "image": "aizawl-durtlang-hills.jpg" },
+    { "name": "Mizoram State Museum", "image": "aizawl-mizoram-state-museum.jpg" }
+  ],
+  "Kohima": [
+    { "name": "Kohima War Cemetery", "image": "kohima-kohima-war-cemetery.jpg" },
+    { "name": "Dzükou Valley", "image": "kohima-dzkou-valley.jpg" },
+    { "name": "Japfü Peak", "image": "kohima-japf-peak.jpg" }
+  ],
+  "Itanagar": [
+    { "name": "Ita Fort", "image": "itanagar-ita-fort.jpg" },
+    { "name": "Gekar Sinyi", "image": "itanagar-gekar-sinyi.jpg" },
+    { "name": "Jawaharlal Nehru Museum", "image": "itanagar-jawaharlal-nehru-museum.jpg" }
+  ],
+  "Agartala": [
+    { "name": "Ujjayanta Palace", "image": "agartala-ujjayanta-palace.jpg" },
+    { "name": "Neermahal", "image": "agartala-neermahal.jpg" },
+    { "name": "Tripura Sundari Temple", "image": "agartala-tripura-sundari-temple.jpg" }
+  ],
+  "Port Blair": [
+    { "name": "Cellular Jail", "image": "port blair-cellular-jail.jpg" },
+    { "name": "Ross Island", "image": "port blair-ross-island.jpg" },
+    { "name": "Havelock Island", "image": "port blair-havelock-island.jpg" }
+  ],
+  "Pondicherry": [
+    { "name": "Auroville", "image": "pondicherry-auroville.jpg" },
+    { "name": "Promenade Beach", "image": "pondicherry-promenade-beach.jpg" },
+    { "name": "French Quarter", "image": "pondicherry-french-quarter.jpg" }
+  ],
+  "Daman": [
+    { "name": "Devka Beach", "image": "daman-devka-beach.jpg" },
+    { "name": "Jampore Beach", "image": "daman-jampore-beach.jpg" },
+    { "name": "Moti Daman Fort", "image": "daman-moti-daman-fort.jpg" }
+  ],
+  "Diu": [
+    { "name": "Diu Fort", "image": "diu-diu-fort.jpg" },
+    { "name": "Nagoa Beach", "image": "diu-nagoa-beach.jpg" },
+    { "name": "St. Paul Church", "image": "diu-st-paul-church.jpg" }
+  ],
+  "Silvassa": [
+    { "name": "Vanganga Lake", "image": "silvassa-vanganga-lake.jpg" },
+    { "name": "Tribal Museum", "image": "silvassa-tribal-museum.jpg" },
+    { "name": "Hirwa Van Garden", "image": "silvassa-hirwa-van-garden.jpg" }
+  ],
+  "Raipur": [
+    { "name": "Swami Vivekananda Airport", "image": "raipur-swami-vivekananda-airport.jpg" },
+    { "name": "Mahant Ghasidas Memorial Museum", "image": "raipur-mahant-ghasidas-memorial-museum.jpg" },
+    { "name": "Chhattisgarh State Museum", "image": "raipur-chhattisgarh-state-museum.jpg" }
+  ],
+  "Gandhinagar": [
+    { "name": "Akshardham Temple", "image": "gandhinagar-akshardham-temple.jpg" },
+    { "name": "Sabarmati Riverfront", "image": "gandhinagar-sabarmati-riverfront.jpg" },
+    { "name": "Adalaj Stepwell", "image": "gandhinagar-adalaj-stepwell.jpg" }
+  ],
+  "Leh": [
+    { "name": "Leh Palace", "image": "leh-leh-palace.jpg" },
+    { "name": "Pangong Lake", "image": "leh-pangong-lake.jpg" },
+    { "name": "Nubra Valley", "image": "leh-nubra-valley.jpg" }
+  ],
+  "Kavaratti": [
+    { "name": "Kalpeni Island", "image": "kavaratti-kalpeni-island.jpg" },
+    { "name": "Minicoy Island", "image": "kavaratti-minicoy-island.jpg" },
+    { "name": "Agatti Island", "image": "kavaratti-agatti-island.jpg" }
+  ]
+}
